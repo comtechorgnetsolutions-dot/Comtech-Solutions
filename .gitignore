@@ -1,0 +1,12 @@
+.next/
+.next-dashboard/
+node_modules/
+out/
+dist/
+coverage/
+.env*
+!.env.example
+!.env.production.example
+*.tsbuildinfo
+*.db
+*.db-*
